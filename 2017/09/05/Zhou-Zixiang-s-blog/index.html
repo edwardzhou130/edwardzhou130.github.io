@@ -115,7 +115,7 @@
     root: '/',
     scheme: 'Muse',
     version: '5.1.2',
-    sidebar: {"position":"left","display":"post","offset":12,"offset_float":12,"b2t":false,"scrollpercent":false,"onmobile":false},
+    sidebar: {"position":"left","display":"hide","offset":12,"offset_float":12,"b2t":false,"scrollpercent":false,"onmobile":false},
     fancybox: true,
     tabs: true,
     motion: {"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn"}},
@@ -205,6 +205,16 @@
           </a>
         </li>
       
+        
+        <li class="menu-item menu-item-about">
+          <a href="/about/" rel="section">
+            
+              <i class="menu-item-icon fa fa-fw fa-user"></i> <br />
+            
+            About
+          </a>
+        </li>
+      
 
       
     </ul>
@@ -281,6 +291,17 @@
 
           
             
+              <span class="post-comments-count">
+                <span class="post-meta-divider">|</span>
+                <span class="post-meta-item-icon">
+                  <i class="fa fa-comment-o"></i>
+                </span>
+                <a href="/2017/09/05/Zhou-Zixiang-s-blog/#comments" itemprop="discussionUrl">
+                  <span class="post-comments-count disqus-comment-count"
+                        data-disqus-identifier="2017/09/05/Zhou-Zixiang-s-blog/" itemprop="commentCount"></span>
+                </a>
+              </span>
+            
           
 
           
@@ -354,6 +375,13 @@
           
   <div class="comments" id="comments">
     
+      <div id="disqus_thread">
+        <noscript>
+          Please enable JavaScript to view the
+          <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a>
+        </noscript>
+      </div>
+    
   </div>
 
 
@@ -419,15 +447,15 @@
               </span>
             
               <span class="links-of-author-item">
-                <a href="mailto:zhouzixiang130@gmail.com" target="_blank" title="E-Mail">
+                <a href="mailto:zhouzixiang130@gmail.com" target="_blank" title="E-mail">
                   
-                    <i class="fa fa-fw fa-envelope"></i>E-Mail</a>
+                    <i class="fa fa-fw fa-envelope"></i>E-mail</a>
               </span>
             
               <span class="links-of-author-item">
-                <a href="https://www.facebook.com/EdwardZhou130" target="_blank" title="FB Page">
+                <a href="https://www.facebook.com/EdwardZhou130" target="_blank" title="Facebook">
                   
-                    <i class="fa fa-fw fa-facebook-official"></i>FB Page</a>
+                    <i class="fa fa-fw fa-facebook-official"></i>Facebook</a>
               </span>
             
               <span class="links-of-author-item">
@@ -592,6 +620,26 @@
 
   
 
+    
+      <script id="dsq-count-scr" src="https://Edward Zhou.disqus.com/count.js" async></script>
+    
+
+    
+      <script type="text/javascript">
+        var disqus_config = function () {
+          this.page.url = 'http://yoursite.com/2017/09/05/Zhou-Zixiang-s-blog/';
+          this.page.identifier = '2017/09/05/Zhou-Zixiang-s-blog/';
+          this.page.title = 'Zhou Zixiang\'s homepage';
+        };
+        var d = document, s = d.createElement('script');
+        s.src = 'https://Edward Zhou.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', '' + +new Date());
+        (d.head || d.body).appendChild(s);
+      </script>
+    
+
+  
+
 
 
 
@@ -604,10 +652,6 @@
   
 
 
-
-
-
-  
 
 
 
