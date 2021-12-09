@@ -6,9 +6,10 @@ author_profile: true
 ---
 1. **Panoptic-PolarNet: Proposal-free LiDAR Point Cloud Panoptic Segmentation**
 
-   **Zixiang Zhou**, Yang Zhang, Hassan Foroosh
+   **Zixiang Zhou**<sup>\*</sup>, Yang Zhang<sup>\*</sup>, Hassan Foroosh
 
    Conference on Computer Vision and Pattern Recognition (CVPR), 2021
+   \[[Link](https://arxiv.org/abs/2103.14962)\] \[[Github repo](https://github.com/edwardzhou130/Panoptic-PolarNet)\]
 
 2. **PolarNet: An Improved Grid Representation for Online LiDAR Point Clouds Semantic Segmentation**
 
