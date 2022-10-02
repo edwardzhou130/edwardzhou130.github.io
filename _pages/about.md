@@ -8,7 +8,20 @@ redirect_from:
   - /about.html
 ---
 
-I am a fourth-year Ph.D. student in the Department of Computer Science at the University of Central Florida (UCF), under the supervision of Dr. Hassan Foroosh. Before coming to the UCF, I received the B.S. and M.S. degrees in optical engineering from the Beijing Institute of Technology in 2015 and 2018, respectively. My research interests include 3D computer vision, semantic segmentation and augmented reality.
+I am a final-year Ph.D. student in the Department of Computer Science at the University of Central Florida (UCF), under the supervision of Dr. Hassan Foroosh. My research interests include 3D computer vision, semantic segmentation and augmented reality.
+
+**News**
+
+[2022.09] Official implmentation of [CenterFormer](https://github.com/TuSimple/centerformer) is is publicly available at GitHub.\
+[2022.09] Our extended paper of [LidarMultiNet](https://arxiv.org/abs/2209.09385) is released on arXiv. LidarMultiNet currently has the SOTA performances on 5 major LiDAR perception benckmarks :fire:. 
+- Waymo LiDAR semantic segmentation (71.1 mIOU)
+- Waymo 3D detection (79.9 mAPH)
+- nuScenes 3D detection (71.6 NDS)
+- nuScenes LiDAR segmentation (81.4 mIoU)
+- nuScenes panoptic segmentation (81.4 PQ)
+
+[2022.07] One oral paper accepted in ECCV 2022.\
+[2022.05] LidarMultiNet is the official winner of the Waymo Open Dataset 3D semantic segmentation challenge 2022
 
 **Work Experience**
 

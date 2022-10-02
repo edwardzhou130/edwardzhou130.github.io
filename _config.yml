@@ -7,7 +7,7 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Zixiang Zhou's personal website"
+title                    : "Zixiang Zhou"
 title_separator          : "-"
 name                     : &name "Zixiang Zhou"
 description              : &description "PhD. student at the University of Central Florida"
