@@ -10,10 +10,10 @@ redirect_from:
 
 I am a final-year Ph.D. student in the Department of Computer Science at the University of Central Florida (UCF), under the supervision of Dr. Hassan Foroosh. My research interests include 3D computer vision, semantic segmentation and augmented reality.
 
-**News**
+## News
 
 [2022.09] The official implementation of [CenterFormer](https://github.com/TuSimple/centerformer) is publicly available on GitHub.\
-[2022.09] Our extended paper of [LidarMultiNet](https://arxiv.org/abs/2209.09385) is released on arXiv. LidarMultiNet currently has the SOTA performances on 5 major LiDAR perception benchmarks :fire:. 
+[2022.09] Our extended paper of [LidarMultiNet](https://arxiv.org/abs/2209.09385) is released on arXiv. LidarMultiNet currently has the SOTA performances on 5 major LiDAR perception benchmarks. 
 - Waymo LiDAR semantic segmentation (71.1 mIOU)
 - Waymo 3D detection (79.9 mAPH)
 - nuScenes 3D detection (71.6 NDS)
@@ -23,7 +23,7 @@ I am a final-year Ph.D. student in the Department of Computer Science at the Uni
 [2022.07] One oral paper accepted in ECCV 2022.\
 [2022.05] LidarMultiNet is the official winner of the Waymo Open Dataset 3D semantic segmentation challenge 2022
 
-**Work Experience**
+## Work Experience
 
 * May. 2021 - present: Tusimple
   * Deep Perception Research Intern
