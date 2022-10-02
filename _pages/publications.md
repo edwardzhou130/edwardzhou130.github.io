@@ -30,7 +30,7 @@ author_profile: true
    \[[Link](https://arxiv.org/abs/2003.14032)\] \[[Github repo](https://github.com/edwardzhou130/PolarSeg)\] \[[Intro Video](https://www.youtube.com/watch?v=iIhttRSMqjE)\]
 
 6. **Accurate Initial State Estimation in a Monocular Visual-Inertial SLAM System**\
-   Xufu Mu, Jing Chen, **Zixiang Zhou**, Zhen Leng and Lei Fan\
+   Xufu Mu, Jing Chen, **Zixiang Zhou**, Zhen Leng, Lei Fan\
    Sensors\
    \[[Link](https://www.mdpi.com/1424-8220/18/2/506/htm)\]
 

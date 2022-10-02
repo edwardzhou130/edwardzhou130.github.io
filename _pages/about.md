@@ -12,8 +12,8 @@ I am a final-year Ph.D. student in the Department of Computer Science at the Uni
 
 **News**
 
-[2022.09] Official implmentation of [CenterFormer](https://github.com/TuSimple/centerformer) is is publicly available at GitHub.\
-[2022.09] Our extended paper of [LidarMultiNet](https://arxiv.org/abs/2209.09385) is released on arXiv. LidarMultiNet currently has the SOTA performances on 5 major LiDAR perception benckmarks :fire:. 
+[2022.09] The official implementation of [CenterFormer](https://github.com/TuSimple/centerformer) is publicly available on GitHub.\
+[2022.09] Our extended paper of [LidarMultiNet](https://arxiv.org/abs/2209.09385) is released on arXiv. LidarMultiNet currently has the SOTA performances on 5 major LiDAR perception benchmarks :fire:. 
 - Waymo LiDAR semantic segmentation (71.1 mIOU)
 - Waymo 3D detection (79.9 mAPH)
 - nuScenes 3D detection (71.6 NDS)
