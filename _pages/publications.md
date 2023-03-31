@@ -11,7 +11,7 @@ author_profile: true
 
 2. **LidarMultiNet: Towards a Unified Multi-task Network for LiDAR Perception**\
    Dongqiangzi Ye<sup>\*</sup>, **Zixiang Zhou**<sup>\*</sup>, Weijia Chen<sup>\*</sup>, Yufei Xie<sup>\*</sup>, Yu Wang, Panqu Wang, Hassan Foroosh\
-   Conference on Artificial Intelligence (AAAI Oral)\
+   Conference on Artificial Intelligence (AAAI Oral), 2023\
    \[[Link](https://arxiv.org/abs/2209.09385)\]
 
 3. **CenterFormer: Center-based Transformer for 3D Object Detection**\
