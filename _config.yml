@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Zixiang Zhou"
 title_separator          : "-"
 name                     : &name "Zixiang Zhou"
-description              : &description "PhD. student at the University of Central Florida"
+description              : &description "Software Engineer at Google"
 url                      : https://edwardzhou130.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "edwardzhou130.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Zixiang Zhou"
   avatar           : "profile.jpg"
-  bio              : "PhD. student at the University of Central Florida"
-  location         : "Orlando, FL"
+  bio              : "Software Engineer at Google"
+  location         : "San Jose, CA"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=0SnTURUAAAAJ&hl=zh-CN"
-  email            : "zhouzixiang@knights.ucf.edu"
+  email            : "zixiang.zhou@ucf.edu"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      : # "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "https://www.linkedin.com/in/zixiang-zhou-67138014b/"
   orcid            : # "http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :
