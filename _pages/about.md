@@ -8,9 +8,10 @@ redirect_from:
   - /about.html
 ---
 
-I am working as a Senior Machine Learning Engineer at Luminar Technologies. I received my Ph.D. degree in the Department of Computer Science at the University of Central Florida (UCF), under the supervision of Dr. Hassan Foroosh. My research interests include 3D computer vision, semantic segmentation and augmented reality.
+I am currently a Software Engineer at Google, working on foundational models. Prior to this, I earned my Ph.D. in Computer Science from the University of Central Florida, where I was advised by Dr. Hassan Foroosh. I also worked at Luminar Technologies, focusing on LiDAR perception models. My research interests include Machine Learning, 3D Computer Vision, LiDAR Perception, and Foundational Models.
 
 ## News
+[2025.01] Joined Google as a Software Engineer working on foundational models.\
 [2024.01] Two papers accepted in ICRA 2024.\
 [2023.12] I successfully defended my PhD thesis, titled ["Towards a Robust and Efficient Deep Neural Network for the Lidar Point Cloud Perception"](https://stars.library.ucf.edu/etd2023/52/).\
 [2023.06] One paper accepted in IROS 2023.\
@@ -28,14 +29,11 @@ I am working as a Senior Machine Learning Engineer at Luminar Technologies. I re
 [2022.05] LidarMultiNet is the official winner of the Waymo Open Dataset 3D semantic segmentation challenge 2022
 
 ## Work Experience
-* Sep. 2023 - Present: Luminar Technologies
+* Jan. 2025 - Present: Google
+  * Software Engineer
+
+* Sep. 2023 - Jan. 2025: Luminar Technologies
   * Senior Machine Learning Engineer
 
 * May. 2021 - Dec. 2022: Tusimple
   * Deep Perception Research Intern
-
-* Aug. 2018 - Dec. 2023: University of Central Florida
-  * Research Assistant
-
-* Oct. 2018 - Aug. 2019: Photon-X
-  * Software Engineer Intern
